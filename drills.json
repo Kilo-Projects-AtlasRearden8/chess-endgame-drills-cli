@@ -1,0 +1,26 @@
+[
+  {
+    "id": "kpk",
+    "fen": "8/8/8/8/8/4K3/4p3/4k3 w - - 0 1",
+    "name": "King and pawn versus king",
+    "goal": "Promote the pawn without stalemating the black king"
+  },
+  {
+    "id": "krk",
+    "fen": "8/8/8/8/8/4K3/4R3/4k3 w - - 0 1",
+    "name": "King and rook versus king",
+    "goal": "Checkmate the black king with the rook"
+  },
+  {
+    "id": "kqk",
+    "fen": "8/8/8/8/8/4K3/4Q3/4k3 w - - 0 1",
+    "name": "King and queen versus king",
+    "goal": "Checkmate the black king with the queen"
+  },
+  {
+    "id": "kpk-draw",
+    "fen": "8/8/8/8/8/8/4k3/4K3 b - - 0 1",
+    "name": "King and pawn versus king (black to save)",
+    "goal": "Black: draw by stalemate or capture the pawn"
+  }
+]
